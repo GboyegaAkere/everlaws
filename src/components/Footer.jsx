@@ -92,11 +92,11 @@ export default function Footer() {
                 href="tel:+15551234567"
                 className="text-sm text-slate hover:text-ink transition-colors"
               >
-                +12764949802
+                +13524005170
               </a>
 
                <p className="text-sm text-slate leading-5">
-                1002 Melville Street Memphis,Tennessee
+                38109 Melville Street Memphis,Tennessee
               </p>
 
               <a
